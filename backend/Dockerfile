@@ -28,6 +28,7 @@ LABEL org.opencontainers.image.source="https://github.com/Sandeep-Hipparagi/Nexu
       org.opencontainers.image.description="Multi-agent incident intelligence on FalkorDB: deterministic tenant isolation, Cypher-level execution traces, MCP tooling, and episodic graph memory" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.title="NexusGraph" \
+      org.opencontainers.image.url="https://github.com/Sandeep-Hipparagi/NexusGraph" \
       org.opencontainers.image.version="1.0.0"
 
 EXPOSE 8000
